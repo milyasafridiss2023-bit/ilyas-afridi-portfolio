@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/yt", "destination": "https://www.youtube.com/@hack-sphere-x", "permanent": false },
+    { "source": "/wa", "destination": "https://wa.me/923059773959", "permanent": false },
+    { "source": "/github", "destination": "https://github.com/milyasafridiss2023-bit", "permanent": false },
+    { "source": "/bot", "destination": "https://bot.milyasafr.cv", "permanent": false },
+    { "source": "/downloader", "destination": "https://downloader.milyasafr.cv", "permanent": false },
+    { "source": "/ai", "destination": "https://ai.milyasafr.cv", "permanent": false },
+    { "source": "/typing", "destination": "https://typing.milyasafr.cv", "permanent": false }
+  ]
+}
